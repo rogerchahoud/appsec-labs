@@ -10,7 +10,7 @@ Desenvolvedor/sistemas na MODEC desde 2022 (Python, APIs, CI/CD, IAM), em transi
 
 | # | Vulnerabilidade | Lab | Severidade | Status |
 |---|---|---|---|---|
-| 01 | SQL Injection | PortSwigger Academy | Alta | Em andamento |
+| 01 | [SQL Injection](relatorios/01-sql-injection-portswigger.md) | PortSwigger Academy | Alta | Concluído |
 
 ## Regras
 
